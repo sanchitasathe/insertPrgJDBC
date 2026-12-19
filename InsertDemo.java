@@ -11,7 +11,7 @@ public class InsertDemo {
     public static void main(String[] args) {
         String url = "jdbc:mysql://localhost:3306/testdb";
         String user = "root";
-        String password = "San11@sathe"; 
+        String password = "YOUR_PASSWORD_HERE"; 
         String query = "INSERT INTO students (name, age) VALUES (?, ?)";
         Scanner sc = new Scanner(System.in);
 
